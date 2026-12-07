@@ -15,8 +15,9 @@ set -eu
 # Previous pin: 2.1.119 until 20260814
 # Previous pin: 2.1.232 until 20260825
 # Previous pin: 2.1.241 until 20260903
-# 2.1.259: current latest; claude-fable-5-1 needs 2.1.151 or newer.
-CLAUDE_CODE_VERSION="2.1.259"
+# Previous pin: 2.1.259 until 20261207
+# 2.1.337: 2026-12-07 時点の最新版。claude-fable-5-1 は 2.1.151 以降が必要。
+CLAUDE_CODE_VERSION="2.1.337"
 
 if [ "$(id -u)" -ne 0 ]; then
     echo "Script must be run as root. Use sudo, su, or add \"USER root\" to your Dockerfile before running this script."
